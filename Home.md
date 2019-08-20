@@ -2,5 +2,5 @@ Welcome to the vue-unique-ui wiki!
 
 ### Quick Start
 
-[getting started](https://github.com/YuFy1314/my-mailefengle-gallery/wiki/getting-started)
+[getting started](https://github.com/u-max/vue-unique-ui/wiki/getting-started)
 
