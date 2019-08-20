@@ -6,4 +6,4 @@ Welcome to the vue-unique-ui wiki!
 
 ## Components
 
-* [Toast](https://github.com/u-max/vue-unique-ui/wiki/Toast)  toast提示框
+* [Toast](https://github.com/u-max/vue-unique-ui/wiki/Toast):  toast提示框
