@@ -4,6 +4,6 @@ Welcome to the vue-unique-ui wiki!
 
 [getting started](https://github.com/u-max/vue-unique-ui/wiki/getting-started)
 
-## API
+## Components
 
-For more information, please refer to [API](https://github.com/u-max/vue-unique-ui/wiki/api) in our documentation.
+* [Toast](https://github.com/u-max/vue-unique-ui/wiki/Toast)  toast提示框
