@@ -17,7 +17,16 @@ isShow | 显示状态，是否可见 | Boolean | true/false | false|
 title | 标题 | String | - | 温馨提示| 
 text | 提示信息说明 | String | - | 欢迎使用uniqueUI| 
 isCancelButton | 显示状态，是否显示取消按钮 | Boolean | true/false | false| 
-text | 提示信息说明 | String | - | 欢迎使用uniqueUI| 
+submitText | 确定按钮文字 | String | - | 确定| 
+cancelText | 取消按钮文字 | String | - | 取消| 
 
-Preview ☟：
+#### Events ☟
+ > 给父组件emit的事件, 通过v-on来接收:
+
+事件名 | 描述 | 参数 
+:-: | :-: | :-: 
+submitToast | 点击确认按钮后触发 | 事件对象 e| 
+cancelToast | 点击取消按钮后触发 | 事件对象 e| 
+
+#### Preview ☟：
 
