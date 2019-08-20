@@ -15,6 +15,8 @@ text | 提示信息说明 | String | - | 欢迎使用uniqueUI|
 isCancelButton | 显示状态，是否显示取消按钮 | Boolean | true/false | false| 
 submitText | 确定按钮文字 | String | - | 确定| 
 cancelText | 取消按钮文字 | String | - | 取消| 
+submitBtnStyle | 确定按钮的样式 | Object | - | {}| 
+cancelBtnStyle | 取消按钮的样式 | Object | - | {}| 
 
 ### ➢ Events ☟
  > 给父组件emit的事件, 通过v-on来接收:
