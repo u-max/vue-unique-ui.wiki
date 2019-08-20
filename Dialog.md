@@ -4,11 +4,11 @@ Dialog，又称作Modal模态框。
 
 弹框，功能类似于浏览器自带的 alert/confirm。
 
-#### Code ☟：
+### Code ☟：
 
     <Toast :oToastOptions="oToastOptions" @submitToast="submitToast"></Toast>
 
-#### Options ☟
+### Options ☟
  > 通过oToastOptions对象接受的props配置项, 该对象内包含以下参数:
  
 参数 | 描述 | 类型 | 可选值 | 默认值
@@ -20,7 +20,7 @@ isCancelButton | 显示状态，是否显示取消按钮 | Boolean | true/false 
 submitText | 确定按钮文字 | String | - | 确定| 
 cancelText | 取消按钮文字 | String | - | 取消| 
 
-#### Events ☟
+### Events ☟
  > 给父组件emit的事件, 通过v-on来接收:
 
 事件名 | 描述 | 参数 
@@ -28,5 +28,5 @@ cancelText | 取消按钮文字 | String | - | 取消|
 submitToast | 点击确认按钮后触发 | 事件对象 e| 
 cancelToast | 点击取消按钮后触发 | 事件对象 e| 
 
-#### Preview ☟：
+### Preview ☟：
 
