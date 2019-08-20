@@ -7,4 +7,5 @@ Welcome to the vue-unique-ui wiki!
 ## Components
 
 ➢ [Toast](https://github.com/u-max/vue-unique-ui/wiki/Toast):  信息提示框
+
 ➢ [Dialog](https://github.com/u-max/vue-unique-ui/wiki/Dialog):  对话框/模态框
