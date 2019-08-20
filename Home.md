@@ -7,4 +7,4 @@ Welcome to the vue-unique-ui wiki!
 ## Components
 
 * [Toast](https://github.com/u-max/vue-unique-ui/wiki/Toast):  toast提示框
-* [Confirm](https://github.com/u-max/vue-unique-ui/wiki/Confirm):  确认框/alert框
+* [Dialog](https://github.com/u-max/vue-unique-ui/wiki/Dialog):  确认框/alert框
