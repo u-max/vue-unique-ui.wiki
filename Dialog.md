@@ -1,14 +1,23 @@
 Dialog，又称作Modal模态框。
 
-### ➢ Modal
+## ➢ Modal
 
-alert，警告弹框，功能类似于浏览器自带的 alert 弹框，用于提醒、警告用户简单扼要的信息，只有一个“确认”按钮，点击“确认”按钮后关闭弹框。
+弹框，功能类似于浏览器自带的 alert/confirm。
 
-Confirm，确认弹框，功能类似于浏览器自带的 confirm 和 prompt 的集合，可以用于让用户确认/取消确认，也可以让用户填写表单。
-
-Code ☟：
+#### Code ☟：
 
     <Toast :oToastOptions="oToastOptions" @submitToast="submitToast"></Toast>
+
+#### Options ☟
+ > 通过oToastOptions对象接受的props配置项, 该对象内包含以下参数:
+ 
+参数 | 描述 | 类型 | 可选值 | 默认值
+:-: | :-: | :-: | :-: | :-:
+isShow | 显示状态，是否可见 | Boolean | true/false | false| 
+title | 标题 | String | - | 温馨提示| 
+text | 提示信息说明 | String | - | 欢迎使用uniqueUI| 
+isCancelButton | 显示状态，是否显示取消按钮 | Boolean | true/false | false| 
+text | 提示信息说明 | String | - | 欢迎使用uniqueUI| 
 
 Preview ☟：
 
