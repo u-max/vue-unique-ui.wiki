@@ -2,10 +2,10 @@ Dialog，又称作Modal模态框, 功能类似于浏览器自带的 alert/confir
 
 ### ➢ Code ☟：
 
-    <Toast :oToastOptions="oToastOptions" @submitToast="submitToast"></Toast>
+    <Dialog :oDialogOptions="oDialogOptions" @submitDialog="submitDialog"></Dialog>
 
 ### ➢ Options ☟
- > 通过oToastOptions对象接受的props配置项, 该对象内包含以下参数:
+ > 通过oDialogOptions对象接受的props配置项, 该对象内包含以下参数:
  
 参数 | 描述 | 类型 | 可选值 | 默认值
 :-: | :-: | :-: | :-: | :-:
@@ -23,8 +23,8 @@ cancelBtnStyle | 取消按钮的样式 | Object | - | {}|
 
 事件名 | 描述 | 参数 
 :-: | :-: | :-: 
-submitToast | 点击确认按钮后触发 | 事件对象 e| 
-cancelToast | 点击取消按钮后触发 | 事件对象 e| 
+submitDialog | 点击确认按钮后触发 | 事件对象 e| 
+cancelDialog | 点击取消按钮后触发 | 事件对象 e| 
 
 ### ➢ Preview ☟：
 
