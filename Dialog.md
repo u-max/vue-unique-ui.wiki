@@ -2,14 +2,19 @@ Dialog，又称作Modal模态框, 功能类似于浏览器自带的 alert/confir
 
 ### ➢ Code ☟：
 
-    <Dialog :oDialogOptions="oDialogOptions" @submitDialog="submitDialog"></Dialog>
+    <Dialog :isShow="isShow" @submitDialog="submitDialog"></Dialog>
 
 ### ➢ Options ☟
- > 通过oDialogOptions对象接受的props配置项, 该对象内包含以下参数:
+ > 通过v-bind绑定isShow属性:
+
+参数 | 描述 | 类型 | 可选值 | 默认值
+:-: | :-: | :-: | :-: | :-:
+isShow | 显示状态，Modal是否可见 | Boolean | true/false | false| 
+
+ > 通过v-bind绑定oDialogOptions对象, 该对象内包含以下参数:
  
 参数 | 描述 | 类型 | 可选值 | 默认值
 :-: | :-: | :-: | :-: | :-:
-isShow | 显示状态，是否可见 | Boolean | true/false | false| 
 title | 标题 | String | - | 温馨提示| 
 text | 提示信息说明 | String | - | 欢迎使用uniqueUI| 
 isCancelButton | 显示状态，是否显示取消按钮 | Boolean | true/false | false| 
