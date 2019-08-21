@@ -7,7 +7,7 @@ Dialog，又称作Modal模态框, 功能类似于浏览器自带的 alert/confir
 ### ➢ Options ☟
  > 通过v-bind绑定isShow属性:
 
-参数 | 描述 | 类型 | 可选值 | 默认值
+参数 | 描述 | 类型 | 必选项 | 默认值
 :-: | :-: | :-: | :-: | :-:
 isShow | 显示状态，Modal是否可见 | Boolean | true/false | false| 
 
